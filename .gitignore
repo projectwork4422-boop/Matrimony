@@ -1,0 +1,30 @@
+# Next.js
+.next/
+out/
+
+# Uploads (admin branding images)
+public/uploads/
+
+# Node
+node_modules/
+
+# Env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Prisma
+prisma/migrations/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+
+# Build
+build/
+dist/
